@@ -1,7 +1,7 @@
 Welcome to the DroidForce wiki!
 
-# What is DroidForce?
+# DroidForce
 
-# How to run DroidForce?
+# How to run DroidForce
 
 
